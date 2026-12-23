@@ -1,0 +1,32 @@
+.tick {
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 20px 0;
+}
+.tick div {
+  display: inline-flex;
+  gap: 44px;
+  padding-right: 44px;
+  animation: mq 40s linear infinite;
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.tick span {
+  display: inline-flex;
+  align-items: center;
+  gap: 44px;
+}
+.tick span::after {
+  content: "";
+  width: 10px;
+  height: 16px;
+  background: var(--carn);
+  clip-path: polygon(100% 0, 40% 50%, 100% 100%, 60% 100%, 0 50%, 60% 0);
+}
+@keyframes mq {
+  to {
+    transform: translateX(-100%);
+  }
+}

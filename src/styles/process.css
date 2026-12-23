@@ -1,0 +1,98 @@
+#process .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.ctl {
+  display: flex;
+  gap: 10px;
+}
+.ctl button {
+  width: 54px;
+  height: 54px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font: 500 20px var(--sans);
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.ctl button:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+.sl {
+  display: flex;
+  gap: clamp(12px, 2vw, 24px);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin-top: clamp(32px, 4vw, 56px);
+  scrollbar-width: none;
+}
+.sl::-webkit-scrollbar {
+  display: none;
+}
+.sd {
+  flex: 0 0 min(84%, 540px);
+  scroll-snap-align: start;
+  min-height: 420px;
+  padding: clamp(24px, 3vw, 40px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--soft);
+}
+.sd:nth-child(odd) {
+  background: #11151c;
+  color: #eceae4;
+}
+.sd:last-child {
+  background: var(--lapis);
+  color: #fff;
+}
+.sd:nth-last-child(2) {
+  background: var(--carn);
+  color: #11151c;
+}
+.sd .n {
+  font: 400 clamp(90px, 10vw, 150px)/0.8 var(--serif);
+}
+.sd b {
+  display: block;
+  font-size: clamp(28px, 2.8vw, 36px);
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+.sd p {
+  max-width: 420px;
+  opacity: 0.85;
+}
+.sd .get {
+  font-size: 14px;
+  font-weight: 600;
+  border-top: 1px solid currentColor;
+  padding-top: 12px;
+  margin-top: 16px;
+}
+.prog {
+  height: 2px;
+  background: var(--line);
+  margin-top: 22px;
+  position: relative;
+}
+.prog i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: var(--carn);
+  width: 20%;
+  transition:
+    width 0.4s var(--ease),
+    left 0.4s var(--ease);
+}

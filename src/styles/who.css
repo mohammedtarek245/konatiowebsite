@@ -1,0 +1,22 @@
+#who .grid > div.h {
+  grid-column: 1/7;
+}
+#who .txt {
+  grid-column: 8/13;
+  font-size: 19px;
+  display: grid;
+  gap: 18px;
+  align-self: end;
+}
+#who .txt p + p {
+  color: var(--mut);
+}
+@media (max-width: 860px) {
+  #who .grid > div.h,
+  #who .txt {
+    grid-column: 1/-1;
+  }
+  #who .txt {
+    margin-top: 24px;
+  }
+}

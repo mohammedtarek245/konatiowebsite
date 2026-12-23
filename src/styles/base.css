@@ -1,0 +1,132 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f7f6f2, #0f1217);
+  --ink: light-dark(#11151c, #eceae4);
+  --mut: light-dark(#5b5f68, #9ea3ad);
+  --line: light-dark(#dcd9d1, #262b33);
+  --soft: light-dark(#efede7, #171b22);
+  --card: light-dark(#ffffff, #151920);
+  --bar: light-dark(#2340b8, #eceae4);
+  --lapis: #2340b8;
+  --carn: #e4572e;
+  --sans: Geist, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Instrument Serif", Georgia, serif;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 var(--sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  margin: 0;
+}
+h2 {
+  font-size: clamp(36px, 4.8vw, 64px);
+}
+p {
+  margin: 0;
+}
+a {
+  color: inherit;
+}
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(18px, 4vw, 56px);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(12px, 2vw, 24px);
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--carn);
+  outline-offset: 3px;
+}
+section {
+  padding: clamp(72px, 10vw, 136px) 0;
+}
+.kick {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--mut);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.kick::before {
+  content: "";
+  width: 8px;
+  height: 14px;
+  background: var(--carn);
+  clip-path: polygon(100% 0, 40% 50%, 100% 100%, 60% 100%, 0 50%, 60% 0);
+}
+.rv {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.9s var(--ease),
+    transform 0.9s var(--ease);
+}
+.rv.in {
+  opacity: 1;
+  transform: none;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--ink);
+  color: var(--bg);
+  text-decoration: none;
+  padding: 16px 24px;
+  font-weight: 500;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.btn:hover {
+  background: var(--lapis);
+  color: #fff;
+}
+.btn .cv {
+  height: 12px;
+  width: auto;
+  transition: transform 0.3s var(--ease);
+}
+.btn:hover .cv {
+  transform: translateX(-4px);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .rv {
+    opacity: 1;
+    transform: none;
+  }
+}

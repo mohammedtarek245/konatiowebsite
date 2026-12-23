@@ -1,0 +1,65 @@
+header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 20;
+  color: #fff;
+  transition:
+    background 0.35s,
+    color 0.35s,
+    box-shadow 0.35s;
+}
+header.sc {
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: 0 1px 0 var(--line);
+}
+header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+  transition: height 0.3s var(--ease);
+}
+header.sc .wrap {
+  height: 60px;
+}
+.logo {
+  height: 24px;
+  width: auto;
+  display: block;
+}
+header:not(.sc) .logo .kb,
+header:not(.sc) .logo rect {
+  fill: #fff;
+}
+nav {
+  display: flex;
+  gap: 30px;
+  font-size: 15px;
+  align-items: center;
+}
+nav a {
+  text-decoration: none;
+  opacity: 0.75;
+  transition: opacity 0.2s;
+}
+nav a:hover,
+nav a.on {
+  opacity: 1;
+}
+nav .w {
+  opacity: 1;
+  font-weight: 500;
+  border: 1px solid currentColor;
+  padding: 9px 16px;
+}
+nav .w:hover {
+  background: var(--carn);
+  border-color: var(--carn);
+  color: #11151c;
+}
+@media (max-width: 820px) {
+  nav a:not(.w) {
+    display: none;
+  }
+}
