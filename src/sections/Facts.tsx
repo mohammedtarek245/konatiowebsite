@@ -27,10 +27,6 @@ export function Facts() {
           <b>{count}</b>
           <span>paying customers is our first milestone, not our finish line</span>
         </Reveal>
-        <Reveal className="f">
-          <b>2</b>
-          <span>bases, Budapest and Delaware, working with founders across Europe and North America</span>
-        </Reveal>
       </div>
     </div>
   );

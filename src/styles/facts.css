@@ -3,7 +3,7 @@
 }
 .facts .wrap {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .facts div.f {
   padding: clamp(28px, 4vw, 48px) clamp(0px, 2vw, 24px) clamp(28px, 4vw, 48px) 0;

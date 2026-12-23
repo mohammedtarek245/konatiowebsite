@@ -51,7 +51,7 @@ export function Hero() {
       <div className="in">
         <div className="wrap">
           <p className="loc">
-            <i></i>Venture studio · Budapest and Delaware
+            <i></i>Venture studio
           </p>
           <h1>
             <span className="l1">

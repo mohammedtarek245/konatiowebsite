@@ -13,8 +13,9 @@ export const partners: Partner[] = [
   {
     name: "Mohammed Tarek",
     role: "Co-founder and Managing Partner",
-    bio: "Engineer and product builder. Leads architecture, engineering and delivery on every venture.",
+    bio: "Nearly 4 years in software, with experience working in Egypt and Gulf markets. Engineer and product builder. Leads architecture, engineering and delivery on every venture.",
     photo: tarekPhoto,
+    linkedIn: "https://www.linkedin.com/in/mohammed-tarek-67b822254",
   },
   {
     name: "Mohamed Elkady",

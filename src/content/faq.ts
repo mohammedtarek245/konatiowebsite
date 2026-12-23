@@ -21,7 +21,7 @@ export const faqs = [
   },
   {
     question: "Where are you based?",
-    answer: "Budapest, Hungary and Delaware, USA. We work with founders across Europe and North America.",
+    answer: "We aren't tied to any one country for now. We work with founders across Europe and North America.",
   },
   {
     question: "Can we hire you just to build?",

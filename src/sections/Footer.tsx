@@ -10,7 +10,7 @@ export function Footer() {
     <footer>
       <div className="wrap">
         <Logo className="logo" />
-        <span>Konatio · Budapest, Hungary · Delaware, USA</span>
+        <span>Konatio</span>
         <span className="fl">
           <a href="/privacy.html">Privacy</a>
           <a href="mailto:info@konatio.com">info@konatio.com</a>

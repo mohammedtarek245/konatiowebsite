@@ -4,14 +4,14 @@ export function PrivacyPage() {
   return (
     <SubpageLayout>
       <h1>Privacy notice</h1>
-      <p>Last updated: 17 December 2026</p>
+      <p>Last updated: 23 December 2026</p>
       <p>
         This notice explains what personal data Konatio collects through this website, why, and what rights
         you have under the EU General Data Protection Regulation (GDPR).
       </p>
       <h2>Who is responsible</h2>
       <p>
-        Konatio, with bases in Budapest, Hungary and Delaware, USA, is the controller of your personal data.
+        Konatio is the controller of your personal data.
         For any privacy question or request, email <a href="mailto:info@konatio.com">info@konatio.com</a>.
       </p>
       <h2>What we collect</h2>
@@ -48,12 +48,7 @@ export function PrivacyPage() {
         <a href="mailto:info@konatio.com">info@konatio.com</a> and we'll respond within one month.
       </p>
       <p>
-        You also have the right to complain to the Hungarian National Authority for Data Protection and
-        Freedom of Information (NAIH),{" "}
-        <a href="https://naih.hu" rel="noopener noreferrer" target="_blank">
-          naih.hu
-        </a>
-        , or to the data protection authority in your own country.
+        You also have the right to complain to the data protection authority in your own country.
       </p>
       <h2>Security</h2>
       <p>

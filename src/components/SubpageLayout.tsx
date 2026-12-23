@@ -16,7 +16,7 @@ export function SubpageLayout({ children }: { children: ReactNode }) {
       </header>
       <main>{children}</main>
       <footer>
-        Konatio · Budapest, Hungary · Delaware, USA · <a href="mailto:info@konatio.com">info@konatio.com</a>
+        Konatio · <a href="mailto:info@konatio.com">info@konatio.com</a>
       </footer>
     </>
   );
