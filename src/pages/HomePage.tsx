@@ -7,7 +7,8 @@ import { Footer } from "../sections/Footer";
 import { Header } from "../sections/Header";
 import { Hero } from "../sections/Hero";
 import { Offer } from "../sections/Offer";
-import { Partners } from "../sections/Partners";
+// Partners section hidden for now. To restore, uncomment this import, <Partners /> below, and the nav link in Header.tsx.
+// import { Partners } from "../sections/Partners";
 import { Process } from "../sections/Process";
 import { Ticker } from "../sections/Ticker";
 import { WhoWeWorkWith } from "../sections/WhoWeWorkWith";
@@ -24,7 +25,7 @@ export function HomePage() {
       <Deal />
       <Process />
       <Example />
-      <Partners />
+      {/* <Partners /> */}
       <Faq />
       <Contact />
       <Footer />

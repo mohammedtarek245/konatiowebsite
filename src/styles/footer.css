@@ -30,3 +30,22 @@ footer a {
   color: #eceae4;
   text-underline-offset: 4px;
 }
+footer .social {
+  display: flex;
+  gap: 8px;
+}
+footer .social a {
+  display: block;
+  padding: 6px;
+  transition: color 0.2s, filter 0.2s;
+}
+footer .social a:hover,
+footer .social a:focus-visible {
+  color: #e4572e;
+  filter: drop-shadow(0 0 8px rgb(228 87 46 / 0.7));
+}
+footer .social svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}

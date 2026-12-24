@@ -6,7 +6,7 @@ const links = [
   { id: "get", label: "What you get" },
   { id: "deal", label: "The deal" },
   { id: "process", label: "Process" },
-  { id: "partners", label: "Partners" },
+  // { id: "partners", label: "Partners" },
   { id: "faq", label: "FAQ" },
   { id: "contact", label: "Talk to us", button: true },
 ];
